@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Social Media Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #ff4d6d, #ff758f);
+    color: white;
+    text-align: center;
+    padding: 40px;
+    animation: fadeDown 1s ease;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* Sections */
+section {
+    padding: 30px;
+    margin: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    animation: fadeUp 1s ease;
+}
+
+/* Cards */
+.projects {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 220px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fafafa;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card img {
+    width: 100%;
+}
+
+.card p {
+    padding: 10px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Lists */
+ul {
+    padding-left: 20px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #333;
+    color: white;
+}
+
+/* Animations */
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Murari Neelima</h1>
+    <p>Social Media Trainee Portfolio</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        I am a creative fresher interested in social media marketing.
+        I enjoy creating content, writing captions, and following trends.
+    </p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <ul>
+        <li>Content Creation</li>
+        <li>Caption Writing</li>
+        <li>Canva Design</li>
+        <li>Basic Video Editing</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Sample Posts</h2>
+    <div class="projects">
+
+        <div class="card">
+            <img src="post1.jpg">
+            <p>Budget fashion under ₹500 🔥</p>
+        </div>
+
+        <div class="card">
+            <img src="post2.jpg">
+            <p>Upgrade your style 👗</p>
+        </div>
+
+        <div class="card">
+            <img src="post3.jpg">
+            <p>Top deals you can’t miss 💥</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Reel Ideas</h2>
+    <ul>
+        <li>3 outfits under ₹500</li>
+        <li>Before vs After styling</li>
+        <li>Daily deals showcase</li>
+    </ul>
+</section>
+
+<footer>
+    <p>Contact: murarineelima24@gmail.com</p>
+</footer>
+
+</body>
+</html>
